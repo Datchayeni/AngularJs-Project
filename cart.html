@@ -1,0 +1,26 @@
+<h2>Your Cart</h2>
+<div ng-if="cart.length === 0">
+  <p>Your cart is empty.</p>
+</div>
+
+<div ng-if="cart.length > 0">
+  <table class="table table-bordered">
+    <thead>
+      <tr>
+        <th>Flower</th>
+        <th>Price</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr ng-repeat="item in cart track by $index">
+        <td>{{item.name}}</td>
+        <td>₹{{item.price}}</td>
+        <td><button class="btn btn-danger btn-sm" ng-click="removeItem($index)">Remove</button></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h5>Total: ₹{{getTotal()}}</h5>
+  <button class="btn btn-primary" ng-click="confirmOrder()">Confirm Order</button>
+</div>

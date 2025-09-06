@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="blossomCartApp">
+<head>
+  <meta charset="UTF-8">
+  <title>Blossom Cart</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.3/angular.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.3/angular-route.min.js"></script>
+  <script src="bloom.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+</head>
+<body class="p-3">
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-light mb-4">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#/!bloomcart_home">BlossomCart</a>
+      <div class="navbar-nav">
+        <a class="nav-link" href="#!/bloomcart_home">Home</a>
+        <a class="nav-link" href="#!/bloomcart_flowers">Flowers</a>
+        <a class="nav-link" href="#!/cart">Cart</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div ng-view></div>
+  </div>
+
+</body>
+</html>
